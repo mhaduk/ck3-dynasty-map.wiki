@@ -24,7 +24,7 @@ Definition basis: the reviewed F-003 semantic contract and accepted ADR-008/009/
 
 ## Screenshots and guide
 
-**Guide: TODO.** Prepare release-specific selection, Refresh and return-to-native instructions after the UI and runtime behavior are accepted.
+**Guide:** [F-001 map painting, usage, tests and limits](F001-Map-Painting). It describes the accepted bounded menu and ordinary flow and keeps diagnostic/lifecycle limits explicit.
 
 ![Temporary user-supplied reference showing pale green territory, surrounding grey land and tan impassable areas](https://github.com/user-attachments/assets/a7e0b506-5f18-4011-b997-71d27b0db868)
 
@@ -36,7 +36,7 @@ This user-supplied screenshot is a temporary appearance reference for native Bar
 |---|---:|---:|---:|---:|---|
 | R | 15 | 106,527,859 | 102,845,824 | $15.38 | Partial: 9/15 tasks measured; missing N/A; unpriced buckets excluded; USD sums before rounding |
 | T | 9 | 104,056,699 | 100,618,752 | $10.74 | Partial: 7/9 tasks measured; missing N/A and unpriced buckets excluded; $10.73696122 sum of unrounded known priced task components, displayed rounded; Standard rates; coverage partial; unrounded sum rederived from named task counters/pricing for T-001/T-002/T-006/T-007 and the newly closed tasks |
-| F | 0 | N/A | N/A | N/A | No eligible closed tasks; F-001 remains open |
+| F | 1 | 156,606,765 | 150,695,296 | $33.04 | Partial: F-001 bounded closeout; one unknown model and four unpriced review responses; cutoff 2026-10-23T20:25:32.055275Z |
 | B | 0 | N/A | N/A | N/A | No eligible closed tasks |
 
 | Group | Task | Measured total tokens | Cached input tokens | API-equivalent USD (known models) | Coverage / source cutoff |
@@ -65,4 +65,5 @@ This user-supplied screenshot is a temporary appearance reference for native Bar
 | T | [T-008 — Workflow optimization after routing](https://github.com/mhaduk/ck3-dynasty-map/issues/32) | 17,172,634 | 16,623,872 | $0.99 | Partial saved GUI/CLI counters through 2026-10-23T17:39:01.530464Z; Standard rates checked 2026-10-23; later closeout excluded |
 | T | [T-009 — Structured preflight evidence](https://github.com/mhaduk/ck3-dynasty-map/issues/35) | 21,427,689 | 20,982,912 | $0.83 | Partial saved GUI/CLI counters through 2026-10-23T18:16:57.841333Z; Standard rates checked 2026-10-23; mixed planning and later closeout excluded |
 | T | [T-010 — Finite checkpoint metadata comparison](https://github.com/mhaduk/ck3-dynasty-map/issues/36) | 22,167,566 | 21,597,952 | $1.76 | Partial saved GUI/CLI counters through 2026-10-23T19:06:57.266616Z; 14 Sol requests priced at long-context rates individually; later closeout excluded |
+| F | [F-001 — Dynasty map menu and visual contract](https://github.com/mhaduk/ck3-dynasty-map/issues/20) | 156,606,765 | 150,695,296 | $33.04 | Partial; one unknown model and four unpriced review responses; cutoff 2026-10-23T20:25:32.055275Z; request-level Sol long-context rates applied |
 | Unclassified | [chore: complete GitHub Community Standards and add open-source license](https://github.com/mhaduk/ck3-dynasty-map/issues/17) | 3,976,814 | 3,786,112 | $0.06 | Partial historical counters; Standard short-context estimate; request-level thresholds/cache-write/tier details unavailable; unpriced codex-auto-review; 2026-10-22T13:15:22Z |
