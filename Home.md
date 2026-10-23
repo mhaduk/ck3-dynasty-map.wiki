@@ -35,7 +35,7 @@ This user-supplied screenshot is a temporary appearance reference for native Bar
 | Type | Closed tasks (2026-10-23 11:49:30 UTC) | Measured total tokens | Cached input tokens | API-equivalent USD (known models; [Standard rates](https://developers.openai.com/api/docs/pricing), checked 2026-10-23) | Coverage |
 |---|---:|---:|---:|---:|---|
 | R | 15 | 106,527,859 | 102,845,824 | $15.38 | Partial: 9/15 tasks measured; missing N/A; unpriced buckets excluded; USD sums before rounding |
-| T | 5 | 28,338,255 | 27,262,208 | $4.17 | Partial: 2/5 tasks measured; missing N/A; unpriced buckets excluded; USD sums before rounding |
+| T | 5 | 33,013,452 | 31,662,336 | $5.41 | Partial: 3/5 tasks measured; missing N/A; unpriced buckets excluded; USD sums before rounding |
 | F | 0 | N/A | N/A | N/A | No eligible closed tasks; F-001 remains open |
 | B | 0 | N/A | N/A | N/A | No eligible closed tasks |
 
@@ -60,5 +60,5 @@ This user-supplied screenshot is a temporary appearance reference for native Bar
 | T | [T-002 — Per-task AI token accounting and historical backfill](https://github.com/mhaduk/ck3-dynasty-map/issues/24) | 1,902,286 | 1,749,504 | $0.53 | Partial historical counters; Standard short-context estimate; request-level thresholds/cache-write/tier details unavailable; unpriced codex-auto-review; 2026-10-22T13:15:22Z |
 | T | [T-005 — Review and rationalize open research tasks](https://github.com/mhaduk/ck3-dynasty-map/issues/27) | N/A | N/A | N/A | N/A — no measured AI-cost section; not zero |
 | T | [T-004 — Standardize issue title convention in agent configuration](https://github.com/mhaduk/ck3-dynasty-map/issues/26) | N/A | N/A | N/A | N/A — no attributable counters at 2026-10-23T11:26:53Z; not zero |
-| T | [T-007 — Handoff execution plan and CLI progress indicator](https://github.com/mhaduk/ck3-dynasty-map/issues/25) | N/A | N/A | N/A | N/A — attributable counters not supplied at 2026-10-23T11:49:30Z; not zero; historical T-003 collision resolved |
+| T | [T-007 — Handoff execution plan and CLI progress indicator](https://github.com/mhaduk/ck3-dynasty-map/issues/25) | 4,675,197 | 4,400,128 | $1.24 | Saved response counters through original completion 2026-10-23T11:52:07.855Z; later correction excluded; Standard short-context API estimate; unpriced codex-auto-review; replaces erroneous N/A |
 | Unclassified | [chore: complete GitHub Community Standards and add open-source license](https://github.com/mhaduk/ck3-dynasty-map/issues/17) | 3,976,814 | 3,786,112 | $0.06 | Partial historical counters; Standard short-context estimate; request-level thresholds/cache-write/tier details unavailable; unpriced codex-auto-review; 2026-10-22T13:15:22Z |
