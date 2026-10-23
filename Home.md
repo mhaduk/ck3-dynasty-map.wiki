@@ -2,6 +2,8 @@
 
 This wiki records the project's accepted semantic assumptions and research findings. The project remains in research and preparation; these definitions do not claim a finished mod or full runtime acceptance.
 
+Developer workflow: [GUI handoff plans and CLI progress](Handoff-progress).
+
 ## Assumptions and definitions
 
 **Dynasty** is one top-level map-menu entry. It opens **Dynasty Realms**, the default subview. Selecting any subview recomputes that view using fresh player and Dynasty context; **Refresh** recomputes the current view. Opening or closing an unrelated menu preserves the active subview without recomputation. Returning from a native map mode starts at Dynasty Realms. The active indicator and legend must identify the selected view and its category meanings.
@@ -30,10 +32,10 @@ This user-supplied screenshot is a temporary appearance reference for native Bar
 
 ## AI cost estimates
 
-| Type | Closed tasks (2026-10-23 11:26:53 UTC) | Measured total tokens | Cached input tokens | API-equivalent USD (known models; [Standard rates](https://developers.openai.com/api/docs/pricing), checked 2026-10-23) | Coverage |
+| Type | Closed tasks (2026-10-23 11:49:30 UTC) | Measured total tokens | Cached input tokens | API-equivalent USD (known models; [Standard rates](https://developers.openai.com/api/docs/pricing), checked 2026-10-23) | Coverage |
 |---|---:|---:|---:|---:|---|
 | R | 15 | 106,527,859 | 102,845,824 | $15.38 | Partial: 9/15 tasks measured; missing N/A; unpriced buckets excluded; USD sums before rounding |
-| T | 4 | 28,338,255 | 27,262,208 | $4.17 | Partial: 2/4 tasks measured; missing N/A; unpriced buckets excluded; USD sums before rounding |
+| T | 5 | 28,338,255 | 27,262,208 | $4.17 | Partial: 2/5 tasks measured; missing N/A; unpriced buckets excluded; USD sums before rounding |
 | F | 0 | N/A | N/A | N/A | No eligible closed tasks; F-001 remains open |
 | B | 0 | N/A | N/A | N/A | No eligible closed tasks |
 
@@ -58,4 +60,5 @@ This user-supplied screenshot is a temporary appearance reference for native Bar
 | T | [T-002 — Per-task AI token accounting and historical backfill](https://github.com/mhaduk/ck3-dynasty-map/issues/24) | 1,902,286 | 1,749,504 | $0.53 | Partial historical counters; Standard short-context estimate; request-level thresholds/cache-write/tier details unavailable; unpriced codex-auto-review; 2026-10-22T13:15:22Z |
 | T | [T-005 — Review and rationalize open research tasks](https://github.com/mhaduk/ck3-dynasty-map/issues/27) | N/A | N/A | N/A | N/A — no measured AI-cost section; not zero |
 | T | [T-004 — Standardize issue title convention in agent configuration](https://github.com/mhaduk/ck3-dynasty-map/issues/26) | N/A | N/A | N/A | N/A — no attributable counters at 2026-10-23T11:26:53Z; not zero |
+| T | [T-007 — Handoff execution plan and CLI progress indicator](https://github.com/mhaduk/ck3-dynasty-map/issues/25) | N/A | N/A | N/A | N/A — attributable counters not supplied at 2026-10-23T11:49:30Z; not zero; historical T-003 collision resolved |
 | Unclassified | [chore: complete GitHub Community Standards and add open-source license](https://github.com/mhaduk/ck3-dynasty-map/issues/17) | 3,976,814 | 3,786,112 | $0.06 | Partial historical counters; Standard short-context estimate; request-level thresholds/cache-write/tier details unavailable; unpriced codex-auto-review; 2026-10-22T13:15:22Z |
