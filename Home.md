@@ -2,7 +2,7 @@
 
 This wiki records the project's accepted semantic assumptions and research findings. The project remains in research and preparation; these definitions do not claim a finished mod or full runtime acceptance.
 
-Developer workflow: [GUI handoff plans and CLI progress](Handoff-progress) and [model routing](Model-routing). [T-008 / #32](https://github.com/mhaduk/ck3-dynasty-map/issues/32) is planned for a fresh evidence review; no implementation has started.
+Developer workflow: [GUI handoff plans and CLI progress](Handoff-progress), [model routing](Model-routing) and [workflow tools](Workflow-tools). T-008, T-009 and T-010 are closed completed records: [#32](https://github.com/mhaduk/ck3-dynasty-map/issues/32), [#35](https://github.com/mhaduk/ck3-dynasty-map/issues/35), [#36](https://github.com/mhaduk/ck3-dynasty-map/issues/36). Remaining workflow candidates are deferred in [T-011](https://github.com/mhaduk/ck3-dynasty-map/blob/research/native-menu-alternative/docs/tasks/T-011-deferred-workflow-optimizations.md) / [#37](https://github.com/mhaduk/ck3-dynasty-map/issues/37); it remains open and unimplemented.
 
 ## Assumptions and definitions
 
@@ -32,10 +32,10 @@ This user-supplied screenshot is a temporary appearance reference for native Bar
 
 ## AI cost estimates
 
-| Type | Closed tasks (2026-10-23 13:54:50 UTC) | Measured total tokens | Cached input tokens | API-equivalent USD (known models; [Standard rates](https://developers.openai.com/api/docs/pricing), checked 2026-10-23) | Coverage |
+| Type | Closed tasks (2026-10-23 closeout) | Measured total tokens | Cached input tokens | API-equivalent USD (known models; [Standard rates](https://developers.openai.com/api/docs/pricing), checked 2026-10-23) | Coverage |
 |---|---:|---:|---:|---:|---|
 | R | 15 | 106,527,859 | 102,845,824 | $15.38 | Partial: 9/15 tasks measured; missing N/A; unpriced buckets excluded; USD sums before rounding |
-| T | 6 | 43,288,810 | 41,414,016 | $7.16 | Partial: 4/6 tasks measured; missing N/A; unpriced buckets excluded; USD sums before rounding |
+| T | 9 | 104,056,699 | 100,618,752 | $10.74 | Partial: 7/9 tasks measured; missing N/A and unpriced buckets excluded; $10.73696122 sum of unrounded known priced task components, displayed rounded; Standard rates; coverage partial; unrounded sum rederived from named task counters/pricing for T-001/T-002/T-006/T-007 and the newly closed tasks |
 | F | 0 | N/A | N/A | N/A | No eligible closed tasks; F-001 remains open |
 | B | 0 | N/A | N/A | N/A | No eligible closed tasks |
 
@@ -62,4 +62,7 @@ This user-supplied screenshot is a temporary appearance reference for native Bar
 | T | [T-004 — Standardize issue title convention in agent configuration](https://github.com/mhaduk/ck3-dynasty-map/issues/26) | N/A | N/A | N/A | N/A — no attributable counters at 2026-10-23T11:26:53Z; not zero |
 | T | [T-007 — Handoff execution plan and CLI progress indicator](https://github.com/mhaduk/ck3-dynasty-map/issues/25) | 4,675,197 | 4,400,128 | $1.24 | Saved response counters through original completion 2026-10-23T11:52:07.855Z; later correction excluded; Standard short-context API estimate; unpriced codex-auto-review; replaces erroneous N/A |
 | T | [T-006 — Workflow analysis and model-routing contract](https://github.com/mhaduk/ck3-dynasty-map/issues/28) | 10,275,358 | 9,751,680 | $1.74 | Partial finite saved GUI/CLI response counters through 2026-10-23T13:35:00.379783Z; Standard short-context estimate; unpriced/missing usage excluded; later publication excluded |
+| T | [T-008 — Workflow optimization after routing](https://github.com/mhaduk/ck3-dynasty-map/issues/32) | 17,172,634 | 16,623,872 | $0.99 | Partial saved GUI/CLI counters through 2026-10-23T17:39:01.530464Z; Standard rates checked 2026-10-23; later closeout excluded |
+| T | [T-009 — Structured preflight evidence](https://github.com/mhaduk/ck3-dynasty-map/issues/35) | 21,427,689 | 20,982,912 | $0.83 | Partial saved GUI/CLI counters through 2026-10-23T18:16:57.841333Z; Standard rates checked 2026-10-23; mixed planning and later closeout excluded |
+| T | [T-010 — Finite checkpoint metadata comparison](https://github.com/mhaduk/ck3-dynasty-map/issues/36) | 22,167,566 | 21,597,952 | $1.76 | Partial saved GUI/CLI counters through 2026-10-23T19:06:57.266616Z; 14 Sol requests priced at long-context rates individually; later closeout excluded |
 | Unclassified | [chore: complete GitHub Community Standards and add open-source license](https://github.com/mhaduk/ck3-dynasty-map/issues/17) | 3,976,814 | 3,786,112 | $0.06 | Partial historical counters; Standard short-context estimate; request-level thresholds/cache-write/tier details unavailable; unpriced codex-auto-review; 2026-10-22T13:15:22Z |
