@@ -35,7 +35,7 @@ This user-supplied screenshot is a temporary appearance reference for native Bar
 | Type | Closed tasks (2026-10-23 13:54:50 UTC) | Measured total tokens | Cached input tokens | API-equivalent USD (known models; [Standard rates](https://developers.openai.com/api/docs/pricing), checked 2026-10-23) | Coverage |
 |---|---:|---:|---:|---:|---|
 | R | 15 | 106,527,859 | 102,845,824 | $15.38 | Partial: 9/15 tasks measured; missing N/A; unpriced buckets excluded; USD sums before rounding |
-| T | 6 | 43,288,810 | 41,414,016 | $7.15 | Partial: 4/6 tasks measured; missing N/A; unpriced buckets excluded; USD sums before rounding |
+| T | 6 | 43,288,810 | 41,414,016 | $7.16 | Partial: 4/6 tasks measured; missing N/A; unpriced buckets excluded; USD sums before rounding |
 | F | 0 | N/A | N/A | N/A | No eligible closed tasks; F-001 remains open |
 | B | 0 | N/A | N/A | N/A | No eligible closed tasks |
 
