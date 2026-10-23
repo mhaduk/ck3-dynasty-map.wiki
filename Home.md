@@ -30,24 +30,31 @@ This user-supplied screenshot is a temporary appearance reference for native Bar
 
 ## AI cost estimates
 
-| Type | Closed tasks | Measured total tokens | Cached input tokens | API-equivalent USD (known models) |
-|---|---:|---:|---:|---:|
-| R | 9 | 106,527,859 | 102,845,824 | $15.38 |
-| T | 2 | 28,338,255 | 27,262,208 | $4.17 |
-| F | 0 | N/A | N/A | N/A |
-| B | 0 | N/A | N/A | N/A |
+| Type | Closed tasks (2026-10-23 10:28:29 UTC) | Measured total tokens | Cached input tokens | API-equivalent USD (known models; [Standard rates](https://developers.openai.com/api/docs/pricing), checked 2026-10-23) | Coverage |
+|---|---:|---:|---:|---:|---|
+| R | 15 | 106,527,859 | 102,845,824 | $15.38 | Partial: 9/15 tasks measured; missing N/A; unpriced buckets excluded; USD sums before rounding |
+| T | 3 | 28,338,255 | 27,262,208 | $4.17 | Partial: 2/3 tasks measured; missing N/A; unpriced buckets excluded; USD sums before rounding |
+| F | 0 | N/A | N/A | N/A | No eligible closed tasks; F-001 remains open |
+| B | 0 | N/A | N/A | N/A | No eligible closed tasks |
 
-| Group | Task | Measured total tokens | Cached input tokens | API-equivalent USD (known models) |
-|---|---|---:|---:|---:|
-| R | [R-001 — Record installed CK3 version and DLC/playset baseline](https://github.com/mhaduk/ck3-dynasty-map/issues/1) | 291,967 | 280,320 | $0.07 |
-| R | [R-002 — Inspect installed map-mode definitions](https://github.com/mhaduk/ck3-dynasty-map/issues/2) | 1,174,620 | 1,142,016 | $0.21 |
-| R | [R-003 — Inspect map-mode GUI and activation/refresh/exit hooks](https://github.com/mhaduk/ck3-dynasty-map/issues/3) | 1,724,643 | 1,694,208 | $0.27 |
-| R | [R-004 — Generate clean script_docs and dump_data_types](https://github.com/mhaduk/ck3-dynasty-map/issues/4) | 458,820 | 450,176 | $0.08 |
-| R | [R-006 — Verify county-to-holder-to-Dynasty scope links](https://github.com/mhaduk/ck3-dynasty-map/issues/6) | 319,413 | 313,984 | $0.05 |
-| R | [R-014 — Inventory CK3 modding documentation and source hierarchy](https://github.com/mhaduk/ck3-dynasty-map/issues/14) | 6,531,439 | 6,255,360 | $0.57 |
-| R | [R-015 — Investigate Clerical Regions as a custom map renderer](https://github.com/mhaduk/ck3-dynasty-map/issues/15) | 12,749,637 | 12,193,152 | $2.83 |
-| R | [R-016 — Historical My Dynasty pipeline validation on CK3 1.20.1.2](https://github.com/mhaduk/ck3-dynasty-map/issues/16) | 67,656,380 | 65,466,752 | $11.05 |
-| R | [R-017 — Select test character, start year and Dynasty fixtures](https://github.com/mhaduk/ck3-dynasty-map/issues/19) | 15,620,940 | 15,049,856 | $0.24 |
-| T | [T-001 — Incremental agent workflow optimization](https://github.com/mhaduk/ck3-dynasty-map/issues/23) | 26,435,969 | 25,512,704 | $3.64 |
-| T | [T-002 — Per-task AI token accounting and historical backfill](https://github.com/mhaduk/ck3-dynasty-map/issues/24) | 1,902,286 | 1,749,504 | $0.53 |
-| Unclassified | [#17 — Community Standards and open-source license](https://github.com/mhaduk/ck3-dynasty-map/issues/17) | 3,976,814 | 3,786,112 | $0.06 |
+| Group | Task | Measured total tokens | Cached input tokens | API-equivalent USD (known models) | Coverage / source cutoff |
+|---|---|---:|---:|---:|---|
+| R | [R-001 — Record installed CK3 version and DLC/playset baseline](https://github.com/mhaduk/ck3-dynasty-map/issues/1) | 291,967 | 280,320 | $0.07 | Partial historical counters; Standard short-context estimate; request-level thresholds/cache-write/tier details unavailable; 2026-10-22T13:15:22Z |
+| R | [R-002 — Inspect installed map-mode definitions](https://github.com/mhaduk/ck3-dynasty-map/issues/2) | 1,174,620 | 1,142,016 | $0.21 | Partial historical counters; Standard short-context estimate; request-level thresholds/cache-write/tier details unavailable; 2026-10-22T13:15:22Z |
+| R | [R-003 — Inspect map-mode GUI and activation/refresh/exit hooks](https://github.com/mhaduk/ck3-dynasty-map/issues/3) | 1,724,643 | 1,694,208 | $0.27 | Partial historical counters; Standard short-context estimate; request-level thresholds/cache-write/tier details unavailable; 2026-10-22T13:15:22Z |
+| R | [R-004 — Generate clean script_docs and dump_data_types](https://github.com/mhaduk/ck3-dynasty-map/issues/4) | 458,820 | 450,176 | $0.08 | Partial historical counters; Standard short-context estimate; request-level thresholds/cache-write/tier details unavailable; 2026-10-22T13:15:22Z |
+| R | [R-006 — Verify county-to-holder-to-Dynasty scope links](https://github.com/mhaduk/ck3-dynasty-map/issues/6) | 319,413 | 313,984 | $0.05 | Partial historical counters; Standard short-context estimate; request-level thresholds/cache-write/tier details unavailable; 2026-10-22T13:15:22Z |
+| R | [R-007 — Verify liege traversal semantics in target build](https://github.com/mhaduk/ck3-dynasty-map/issues/7) | N/A | N/A | N/A | N/A — no measured AI-cost section; not zero |
+| R | [R-008 — Verify county-to-de-jure-baronies traversal](https://github.com/mhaduk/ck3-dynasty-map/issues/8) | N/A | N/A | N/A | N/A — no measured AI-cost section; not zero |
+| R | [R-010 — Confirm minimal original GUI integration and refresh path](https://github.com/mhaduk/ck3-dynasty-map/issues/10) | N/A | N/A | N/A | N/A — no measured AI-cost section; not zero |
+| R | [R-011 — Capture a clean vanilla error-log baseline](https://github.com/mhaduk/ck3-dynasty-map/issues/11) | N/A | N/A | N/A | N/A — no measured AI-cost section; not zero |
+| R | [R-012 — Install and configure CK3 Tiger locally](https://github.com/mhaduk/ck3-dynasty-map/issues/12) | N/A | N/A | N/A | N/A — no measured AI-cost section; not zero |
+| R | [R-013 — Deferred no-Dynasty local-player fixture and unavailable UI](https://github.com/mhaduk/ck3-dynasty-map/issues/13) | N/A | N/A | N/A | N/A — no measured AI-cost section; not zero |
+| R | [R-014 — Inventory CK3 modding documentation and source hierarchy](https://github.com/mhaduk/ck3-dynasty-map/issues/14) | 6,531,439 | 6,255,360 | $0.57 | Partial historical counters; Standard short-context estimate; request-level thresholds/cache-write/tier details unavailable; unpriced codex-auto-review; 2026-10-22T13:15:22Z |
+| R | [R-015 — Investigate Clerical Regions as a custom map renderer](https://github.com/mhaduk/ck3-dynasty-map/issues/15) | 12,749,637 | 12,193,152 | $2.83 | Partial historical counters; Standard short-context estimate; request-level thresholds/cache-write/tier details unavailable; unpriced codex-auto-review; 2026-10-22T13:15:22Z |
+| R | [R-016 — Historical My Dynasty pipeline validation on CK3 1.20.1.2](https://github.com/mhaduk/ck3-dynasty-map/issues/16) | 67,656,380 | 65,466,752 | $11.05 | Partial historical counters; Standard short-context estimate; request-level thresholds/cache-write/tier details unavailable; unpriced codex-auto-review, unknown; 2026-10-22T13:15:22Z |
+| R | [R-017 — Select test character, start year and Dynasty fixtures](https://github.com/mhaduk/ck3-dynasty-map/issues/19) | 15,620,940 | 15,049,856 | $0.24 | Partial historical counters; Standard short-context estimate; request-level thresholds/cache-write/tier details unavailable; unpriced codex-auto-review; 2026-10-22T13:15:22Z |
+| T | [T-001 — Incremental agent workflow optimization](https://github.com/mhaduk/ck3-dynasty-map/issues/23) | 26,435,969 | 25,512,704 | $3.64 | Partial historical counters; Standard short-context estimate; request-level thresholds/cache-write/tier details unavailable; unpriced codex-auto-review; 2026-10-22T13:15:22Z |
+| T | [T-002 — Per-task AI token accounting and historical backfill](https://github.com/mhaduk/ck3-dynasty-map/issues/24) | 1,902,286 | 1,749,504 | $0.53 | Partial historical counters; Standard short-context estimate; request-level thresholds/cache-write/tier details unavailable; unpriced codex-auto-review; 2026-10-22T13:15:22Z |
+| T | [T-005 — Review and rationalize open research tasks](https://github.com/mhaduk/ck3-dynasty-map/issues/27) | N/A | N/A | N/A | N/A — no measured AI-cost section; not zero |
+| Unclassified | [chore: complete GitHub Community Standards and add open-source license](https://github.com/mhaduk/ck3-dynasty-map/issues/17) | 3,976,814 | 3,786,112 | $0.06 | Partial historical counters; Standard short-context estimate; request-level thresholds/cache-write/tier details unavailable; unpriced codex-auto-review; 2026-10-22T13:15:22Z |
