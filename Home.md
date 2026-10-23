@@ -2,7 +2,7 @@
 
 This wiki records the project's accepted semantic assumptions and research findings. The project remains in research and preparation; these definitions do not claim a finished mod or full runtime acceptance.
 
-Developer workflow: [GUI handoff plans and CLI progress](Handoff-progress).
+Developer workflow: [GUI handoff plans and CLI progress](Handoff-progress) and [model routing](Model-routing). [T-008 / #32](https://github.com/mhaduk/ck3-dynasty-map/issues/32) is planned for a fresh evidence review; no implementation has started.
 
 ## Assumptions and definitions
 
@@ -32,10 +32,10 @@ This user-supplied screenshot is a temporary appearance reference for native Bar
 
 ## AI cost estimates
 
-| Type | Closed tasks (2026-10-23 11:49:30 UTC) | Measured total tokens | Cached input tokens | API-equivalent USD (known models; [Standard rates](https://developers.openai.com/api/docs/pricing), checked 2026-10-23) | Coverage |
+| Type | Closed tasks (2026-10-23 13:35:00 UTC) | Measured total tokens | Cached input tokens | API-equivalent USD (known models; [Standard rates](https://developers.openai.com/api/docs/pricing), checked 2026-10-23) | Coverage |
 |---|---:|---:|---:|---:|---|
 | R | 15 | 106,527,859 | 102,845,824 | $15.38 | Partial: 9/15 tasks measured; missing N/A; unpriced buckets excluded; USD sums before rounding |
-| T | 5 | 33,013,452 | 31,662,336 | $5.41 | Partial: 3/5 tasks measured; missing N/A; unpriced buckets excluded; USD sums before rounding |
+| T | 6 | 43,288,810 | 41,414,016 | $7.15 | Partial: 4/6 tasks measured; missing N/A; unpriced buckets excluded; USD sums before rounding |
 | F | 0 | N/A | N/A | N/A | No eligible closed tasks; F-001 remains open |
 | B | 0 | N/A | N/A | N/A | No eligible closed tasks |
 
@@ -61,4 +61,5 @@ This user-supplied screenshot is a temporary appearance reference for native Bar
 | T | [T-005 — Review and rationalize open research tasks](https://github.com/mhaduk/ck3-dynasty-map/issues/27) | N/A | N/A | N/A | N/A — no measured AI-cost section; not zero |
 | T | [T-004 — Standardize issue title convention in agent configuration](https://github.com/mhaduk/ck3-dynasty-map/issues/26) | N/A | N/A | N/A | N/A — no attributable counters at 2026-10-23T11:26:53Z; not zero |
 | T | [T-007 — Handoff execution plan and CLI progress indicator](https://github.com/mhaduk/ck3-dynasty-map/issues/25) | 4,675,197 | 4,400,128 | $1.24 | Saved response counters through original completion 2026-10-23T11:52:07.855Z; later correction excluded; Standard short-context API estimate; unpriced codex-auto-review; replaces erroneous N/A |
+| T | [T-006 — Workflow analysis and model-routing contract](https://github.com/mhaduk/ck3-dynasty-map/issues/28) | 10,275,358 | 9,751,680 | $1.74 | Partial finite saved GUI/CLI response counters through 2026-10-23T13:35:00.379783Z; Standard short-context estimate; unpriced/missing usage excluded; later publication excluded |
 | Unclassified | [chore: complete GitHub Community Standards and add open-source license](https://github.com/mhaduk/ck3-dynasty-map/issues/17) | 3,976,814 | 3,786,112 | $0.06 | Partial historical counters; Standard short-context estimate; request-level thresholds/cache-write/tier details unavailable; unpriced codex-auto-review; 2026-10-22T13:15:22Z |
