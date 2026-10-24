@@ -20,7 +20,7 @@ The player's subtree includes their vassals even when the player is a vassal. Si
 
 Invalid player or Dynasty means **unavailable**, with no classification or map-result writes. It does not mean Neutral. Context loss, cleanup, restoration, persistence/removal and safe entry remain separate research gates. Primary/Secondary/Neutral are semantic roles; final colors, contrast, layout, ocean and impassable-land treatment remain visual work. The bounded R-016 pipeline evidence does not establish complete semantic coverage, performance or lifecycle safety. All Dynasties remains deferred.
 
-Definition basis: the reviewed F-003 semantic contract and accepted ADR-008/009/010. Public tracking: [F-003 / #22](https://github.com/mhaduk/ck3-dynasty-map/issues/22), [R-016 research](https://github.com/mhaduk/ck3-dynasty-map/issues/16). F-001 owns presentation; F-002 owns color-source/fallback research. F-003's local specification is accepted although its tracking issue remains open at the inventory cutoff.
+Definition basis: the reviewed F-003 semantic contract and accepted ADR-008/009/010. Public tracking: [F-003 / #22](https://github.com/mhaduk/ck3-dynasty-map/issues/22), [R-016 research](https://github.com/mhaduk/ck3-dynasty-map/issues/16). F-001 owns presentation; F-002 now records the user-accepted approximate current-character palette and exact green fallback, with the remaining RGB, missing-slot and removal-safety limits in its [closeout record](https://github.com/mhaduk/ck3-dynasty-map/blob/research/native-menu-alternative/docs/tasks/F-002-dynasty-color-strategy.md). F-003's local specification is accepted although its tracking issue remains open at the inventory cutoff.
 
 ## Screenshots and guide
 
@@ -30,13 +30,21 @@ Definition basis: the reviewed F-003 semantic contract and accepted ADR-008/009/
 
 This user-supplied screenshot is a temporary appearance reference for native Baronies: pale green territory, grey surrounding land and tan impassable areas. It has no view selector or legend, includes a Paused overlay and has a clipped bottom control. It is not a guide or proof of county classification. The published JPEG export has no EXIF/XMP metadata or device-specific color profile; it uses standard sRGB. Replace with accepted feature screenshots when available.
 
+## F-002 accepted color strategy
+
+The current player’s ordered CoA colors select one of 76 complete ordered RGB pairs by six inclusive ±5 byte-channel ranges. The 12 roster entries without color2 and every unknown pair use exact option-B green. The current-character refresh selects once before painting; observer mode hides custom controls when there is no valid player. The user reports the colors work across many characters and observer behavior is correct. The first supplied screenshot shows the accepted brown Dynasty Realms map/tooltip; another shows a different palette. This is an approximate character-associated palette, not a Dynasty-ID color or continuity guarantee. The separately authorized top viewport diagnostic overlay remains in source; it shows channel/cache diagnostics and only Charles pair-2/option-B swatch examples. Its render and placement were not visually established. No full-pair census, missing-slot normalization, exact stored-pixel, performance, or save/removal-safety claim is made. See [F-002 / #21](https://github.com/mhaduk/ck3-dynasty-map/issues/21) and the [canonical record](https://github.com/mhaduk/ck3-dynasty-map/blob/research/native-menu-alternative/docs/tasks/F-002-dynasty-color-strategy.md).
+
+![Accepted first Dynasty entry and tooltip](https://raw.githubusercontent.com/mhaduk/ck3-dynasty-map/research/native-menu-alternative/docs/images/f002/first-entry-dynasty-realms-tooltip.png)
+
+![Different character palette](https://raw.githubusercontent.com/mhaduk/ck3-dynasty-map/research/native-menu-alternative/docs/images/f002/multiple-character-colors.png)
+
 ## AI cost estimates
 
 | Type | Closed tasks (through 2026-10-24) | Measured total tokens | Cached input tokens | API-equivalent USD (known models; [Standard rates](https://developers.openai.com/api/docs/pricing), task-specific checks 2026-10-23/24) | Coverage |
 |---|---:|---:|---:|---:|---|
 | R | 15 | 106,527,859 | 102,845,824 | $15.38 | Partial: 9/15 tasks measured; missing N/A; unpriced buckets excluded; USD sums before rounding |
 | T | 11 | 137,651,832 | 133,403,520 | $12.14 | Partial: 9/11 tasks measured; missing/unpriced counters remain explicit; $12.14326348 known unrounded total; T-012 cutoff 2026-10-24T13:00:08.440Z; later closeout excluded |
-| F | 2 | 296,890,793 | 288,065,024 | $48.34 | Partial: F-001 and F-004 measured at separate finite cutoffs; unpriced buckets excluded; $48.33721066 sum of known task costs before display rounding |
+| F | 3 | 545,740,537 | 531,023,616 | $64.72 | Partial: F-001, F-002 and F-004 measured at separate finite cutoffs; unpriced buckets excluded; $64.72330606 sum of known task costs before display rounding |
 | B | 0 | N/A | N/A | N/A | No eligible closed tasks |
 
 | Group | Task | Measured total tokens | Cached input tokens | API-equivalent USD (known models) | Coverage / source cutoff |
@@ -68,5 +76,6 @@ This user-supplied screenshot is a temporary appearance reference for native Bar
 | T | [T-015 — Diagnostic escalation and independent external review](https://github.com/mhaduk/ck3-dynasty-map/issues/41) | 8,872,726 | 8,519,936 | $0.61 | Partial finite cutoff 2026-10-24T12:12:05Z; 118 mapped responses from one GUI and two CLI sessions; automatic-review counters unavailable; all requests below long-context threshold; API-equivalent Standard rates checked 2026-10-24 |
 | T | [T-012 — GUI context estimates and handoff presentation](https://github.com/mhaduk/ck3-dynasty-map/issues/33) | 24,722,407 | 24,264,832 | $0.80 | Partial: 178 responses, one GUI and one CLI; cutoff 2026-10-24T13:00:08.440Z; unavailable review counters and later closeout excluded; Standard short prices checked 2026-10-24 |
 | F | [F-001 — Dynasty map menu and visual contract](https://github.com/mhaduk/ck3-dynasty-map/issues/20) | 156,606,765 | 150,695,296 | $33.04 | Partial; one unknown model and four unpriced review responses; cutoff 2026-10-23T20:25:32.055275Z; request-level Sol long-context rates applied |
+| F | [F-002 — Character-associated Dynasty palette](https://github.com/mhaduk/ck3-dynasty-map/issues/21) | 248,849,744 | 242,958,592 | $16.39 | Partial finite cutoff 2026-10-24 21:27:16 UTC; 3 GUI session files, 31 CLI session files and one automatic review; 43 mixed-source responses unassigned; `codex-auto-review` unpriced; 72 Sol requests priced at long-context rates; cache writes/service tier unavailable |
 | F | [F-004 — Dynasty Map diagnostics hardening](https://github.com/mhaduk/ck3-dynasty-map/issues/29) | 140,284,028 | 137,369,728 | $15.30 | Partial finite cutoff 2026-10-24 11:20 UTC; 944 responses assigned from mapped GUI/CLI/review turns; four GUI responses unallocated; `codex-auto-review` unpriced; 126 Sol requests priced at long-context rates; external advice counters unavailable |
 | Unclassified | [chore: complete GitHub Community Standards and add open-source license](https://github.com/mhaduk/ck3-dynasty-map/issues/17) | 3,976,814 | 3,786,112 | $0.06 | Partial historical counters; Standard short-context estimate; request-level thresholds/cache-write/tier details unavailable; unpriced codex-auto-review; 2026-10-22T13:15:22Z |
