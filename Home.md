@@ -24,7 +24,7 @@ Definition basis: the reviewed F-003 semantic contract and accepted ADR-008/009/
 
 ## Screenshots and guide
 
-**Guide:** [F-001 map painting, usage, tests and limits](F001-Map-Painting). It describes the accepted bounded menu and ordinary flow and keeps diagnostic/lifecycle limits explicit.
+**Guides:** [F-001 map painting, usage, tests and limits](F001-Map-Painting) and [F-004 diagnostics and modifier gestures](F004-Diagnostics). These describe bounded evidence and keep diagnostic/lifecycle limits explicit.
 
 ![Temporary user-supplied reference showing pale green territory, surrounding grey land and tan impassable areas](https://github.com/user-attachments/assets/a7e0b506-5f18-4011-b997-71d27b0db868)
 
@@ -32,11 +32,11 @@ This user-supplied screenshot is a temporary appearance reference for native Bar
 
 ## AI cost estimates
 
-| Type | Closed tasks (2026-10-23 closeout) | Measured total tokens | Cached input tokens | API-equivalent USD (known models; [Standard rates](https://developers.openai.com/api/docs/pricing), checked 2026-10-23) | Coverage |
+| Type | Closed tasks (through 2026-10-24) | Measured total tokens | Cached input tokens | API-equivalent USD (known models; [Standard rates](https://developers.openai.com/api/docs/pricing), task-specific checks 2026-10-23/24) | Coverage |
 |---|---:|---:|---:|---:|---|
 | R | 15 | 106,527,859 | 102,845,824 | $15.38 | Partial: 9/15 tasks measured; missing N/A; unpriced buckets excluded; USD sums before rounding |
 | T | 9 | 104,056,699 | 100,618,752 | $10.74 | Partial: 7/9 tasks measured; missing N/A and unpriced buckets excluded; $10.73696122 sum of unrounded known priced task components, displayed rounded; Standard rates; coverage partial; unrounded sum rederived from named task counters/pricing for T-001/T-002/T-006/T-007 and the newly closed tasks |
-| F | 1 | 156,606,765 | 150,695,296 | $33.04 | Partial: F-001 bounded closeout; one unknown model and four unpriced review responses; cutoff 2026-10-23T20:25:32.055275Z |
+| F | 2 | 296,890,793 | 288,065,024 | $48.34 | Partial: F-001 and F-004 measured at separate finite cutoffs; unpriced buckets excluded; $48.33721066 sum of known task costs before display rounding |
 | B | 0 | N/A | N/A | N/A | No eligible closed tasks |
 
 | Group | Task | Measured total tokens | Cached input tokens | API-equivalent USD (known models) | Coverage / source cutoff |
@@ -66,4 +66,5 @@ This user-supplied screenshot is a temporary appearance reference for native Bar
 | T | [T-009 — Structured preflight evidence](https://github.com/mhaduk/ck3-dynasty-map/issues/35) | 21,427,689 | 20,982,912 | $0.83 | Partial saved GUI/CLI counters through 2026-10-23T18:16:57.841333Z; Standard rates checked 2026-10-23; mixed planning and later closeout excluded |
 | T | [T-010 — Finite checkpoint metadata comparison](https://github.com/mhaduk/ck3-dynasty-map/issues/36) | 22,167,566 | 21,597,952 | $1.76 | Partial saved GUI/CLI counters through 2026-10-23T19:06:57.266616Z; 14 Sol requests priced at long-context rates individually; later closeout excluded |
 | F | [F-001 — Dynasty map menu and visual contract](https://github.com/mhaduk/ck3-dynasty-map/issues/20) | 156,606,765 | 150,695,296 | $33.04 | Partial; one unknown model and four unpriced review responses; cutoff 2026-10-23T20:25:32.055275Z; request-level Sol long-context rates applied |
+| F | [F-004 — Dynasty Map diagnostics hardening](https://github.com/mhaduk/ck3-dynasty-map/issues/29) | 140,284,028 | 137,369,728 | $15.30 | Partial finite cutoff 2026-10-24 11:20 UTC; 944 responses assigned from mapped GUI/CLI/review turns; four GUI responses unallocated; `codex-auto-review` unpriced; 126 Sol requests priced at long-context rates; external advice counters unavailable |
 | Unclassified | [chore: complete GitHub Community Standards and add open-source license](https://github.com/mhaduk/ck3-dynasty-map/issues/17) | 3,976,814 | 3,786,112 | $0.06 | Partial historical counters; Standard short-context estimate; request-level thresholds/cache-write/tier details unavailable; unpriced codex-auto-review; 2026-10-22T13:15:22Z |
