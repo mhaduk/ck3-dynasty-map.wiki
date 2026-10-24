@@ -15,7 +15,7 @@ The `--execution-plan` argument takes the inner object containing `total_steps` 
 CLI uses the supplied IDs with `progress <ID> --owner <owner> --revision <N> --start <milestone>` and `--done <milestone>`. Concrete commands remain the worker's responsibility. Normal command output appears between compact bars:
 
 ```text
-T-007-EXAMPLE [#####-----] ~50% milestone boundary (IN_PROGRESS)
+●  T-007 [███████████████░░░░░░░░░░░░░░░] ~50% — milestone boundary
 ```
 
 Current and completed IDs persist across interruptions. One stage is current at a time. Repeated current starts or completed finishes at the current revision are silent no-ops; stale revisions are rejected. Keep the last percentage throughout long stages. There is no ETA, elapsed-time display, timer or fabricated within-stage progress.
@@ -27,3 +27,5 @@ For unexpected major work within the frozen scope, `progress --amend '<replaceme
 Failure retains progress below 100. Restart uses the same owner and current revision. Explicit coordinator retry archives the prior attempt, clears current/completed IDs, and retains amendments and the displayed high-water mark; every stage must pass again. Completed or consumed tasks reject progress writes. Owner, revision, locks, safe paths, frozen inputs and publication permissions retain their existing safeguards.
 
 See the [full workflow](https://github.com/mhaduk/ck3-dynasty-map/blob/research/native-menu-alternative/docs/CODEX_WORKFLOW.md#gui-execution-plan-and-cli-progress) and [accepted task record](https://github.com/mhaduk/ck3-dynasty-map/blob/research/native-menu-alternative/docs/tasks/T-007-handoff-progress.md). Offline coverage includes plan validation, amendments, restart, retry, concurrency, interrupted writes, early-completion rejection and a full temporary-root demonstration. T-007 accounting was corrected from 56 saved response records: 4,675,197 total tokens, including 4,400,128 cached input. Known-model Standard API-equivalent usage is about $1.24; automatic review is measured but unpriced. The cutoff is original completion (2026-10-23T11:52:07.855Z); later correction work is excluded. See the canonical record for per-model counters and pricing limits. No CK3 action or measured savings is claimed.
+
+T-012 / [#33](https://github.com/mhaduk/ck3-dynasty-map/issues/33) updates presentation to the canonical 30-cell Unicode bar, readable parent task and green ANSI bullet on color-capable terminals; uncolored output uses the same glyph. Relay meaningful persisted transitions in standalone commentary without ANSI. All original milestone/lifecycle semantics remain unchanged. GUI independently verified 82 affected tests. Handoffs also show actual frozen step count beside the approximate time range; see [GUI context estimates](GUI-context) for calibration and limits.
