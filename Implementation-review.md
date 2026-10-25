@@ -28,3 +28,16 @@ The normal `handoff.render_handoff_table` entry point receives the repository ro
 The reviewer inspects the frozen contract, current result, diff, tests and bounded evidence. T-021 execution observations still require explicit GUI triage; the live optimization inventory remains GUI-owned. See the [T-023 implementation contract](https://github.com/mhaduk/ck3-dynasty-map/blob/ca6184ccf110d8a90e1ba4932364863df2388a04/docs/IMPLEMENTATION_REVIEW.md), [workflow tools](Workflow-tools), and [model routing](Model-routing).
 
 T-023 implementation is accepted locally. Issue [#49](https://github.com/mhaduk/ck3-dynasty-map/issues/49) remains open until GUI verifies the finite-cutoff saved-session accounting and completes the final Wiki cost rollup.
+
+## T-024 routing guardrails
+
+During existing GUI preparation, classify the current operation as MECHANICAL,
+STANDARD, COMPLEX or DIAGNOSTIC and freeze its concise reason in the existing
+contract. Mechanical execution may use Luna without independent review;
+standard/complex review starts at Sol/Medium when useful. High needs a concrete
+risk reason; XHigh/Max is never automatic. Diagnostics reuse T-015.
+After current ACCEPTED, GUI normally checks the receipt only; substantive
+inspection needs a concrete risk. Accepted-work closeout, approved installation
+and deterministic bounded log checks do not inherit the previous reasoning tier.
+Required validation and permissions remain unchanged. See the accepted
+[T-024 record](https://github.com/mhaduk/ck3-dynasty-map/blob/research/native-menu-alternative/docs/tasks/T-024-execution-classification.md).

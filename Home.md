@@ -2,7 +2,7 @@
 
 This wiki records the project's accepted semantic assumptions and research findings. The project remains in research and preparation; these definitions do not claim a finished mod or full runtime acceptance.
 
-Developer workflow: [GUI handoff plans and CLI progress](Handoff-progress), [model routing](Model-routing), [workflow tools](Workflow-tools), [diagnostic escalation](Diagnostic-review), [GUI context estimates](GUI-context), and the accepted [independent implementation review loop](Implementation-review) from [T-023 / #49](https://github.com/mhaduk/ck3-dynasty-map/issues/49); GUI acceptance and finite-cutoff cost closeout are complete. T-008, T-009 and T-010 are closed completed records: [#32](https://github.com/mhaduk/ck3-dynasty-map/issues/32), [#35](https://github.com/mhaduk/ck3-dynasty-map/issues/35), [#36](https://github.com/mhaduk/ck3-dynasty-map/issues/36). Remaining workflow candidates are deferred in [T-011](https://github.com/mhaduk/ck3-dynasty-map/blob/research/native-menu-alternative/docs/tasks/T-011-deferred-workflow-optimizations.md) / [#37](https://github.com/mhaduk/ck3-dynasty-map/issues/37); it remains open and unimplemented.
+Developer workflow: [GUI handoff plans and CLI progress](Handoff-progress), [model routing](Model-routing), [workflow tools](Workflow-tools), [diagnostic escalation](Diagnostic-review), [GUI context estimates](GUI-context), and the accepted [independent implementation review loop](Implementation-review) from [T-023 / #49](https://github.com/mhaduk/ck3-dynasty-map/issues/49); GUI acceptance and finite-cutoff cost closeout are complete. [T-024 / #50](https://github.com/mhaduk/ck3-dynasty-map/issues/50) adds lightweight execution classification and receipt-only finalization; see [routing guardrails](Implementation-review#t-024-routing-guardrails). T-008, T-009 and T-010 are closed completed records: [#32](https://github.com/mhaduk/ck3-dynasty-map/issues/32), [#35](https://github.com/mhaduk/ck3-dynasty-map/issues/35), [#36](https://github.com/mhaduk/ck3-dynasty-map/issues/36). Remaining workflow candidates are deferred in [T-011](https://github.com/mhaduk/ck3-dynasty-map/blob/research/native-menu-alternative/docs/tasks/T-011-deferred-workflow-optimizations.md) / [#37](https://github.com/mhaduk/ck3-dynasty-map/issues/37); it remains open and unimplemented.
 
 ## Assumptions and definitions
 
@@ -45,10 +45,10 @@ The current player’s ordered CoA colors select one of 76 complete ordered RGB 
 | Type | Closed tasks | Total tokens | Cached tokens | API cost |
 |---|---:|---:|---:|---:|
 | R | 15 | 106,527,859 | 102,845,824 | $15.38 |
-| T | 16 | 355,348,546 | 346,985,472 | $25.38 |
+| T | 17 | 374,963,788 | 366,123,776 | $26.54 |
 | F | 3 | 545,740,537 | 531,023,616 | $64.72 |
 | B | 0 | N/A | N/A | N/A |
-| **Total** | **34** | **1,007,616,942** | **980,854,912** | **$105.49** |
+| **Total** | **35** | **1,027,232,184** | **999,993,216** | **$106.65** |
 
 Totals are approximate and based on measured usage; some historical tasks may have incomplete coverage.
 
@@ -85,6 +85,7 @@ Totals are approximate and based on measured usage; some historical tasks may ha
 | T | [T-021 — Post-execution self-review and optimization inventory](https://github.com/mhaduk/ck3-dynasty-map/issues/47) | 23,249,743 | 22,730,624 | $0.95 |
 | T | [T-007 — Canonical task registry and GitHub-first creation](https://github.com/mhaduk/ck3-dynasty-map/issues/31) | 3,415,689 | 3,297,792 | $0.72 |
 | T | [T-023 — Independent CLI implementation review](https://github.com/mhaduk/ck3-dynasty-map/issues/49) | 182,839,219 | 179,688,832 | $10.78 |
+| T | [T-024 — Lightweight execution classification and reasoning-cost guardrails](https://github.com/mhaduk/ck3-dynasty-map/issues/50) | 19,615,242 | 19,138,304 | $1.16 |
 | F | [F-001 — Dynasty map menu and visual contract](https://github.com/mhaduk/ck3-dynasty-map/issues/20) | 156,606,765 | 150,695,296 | $33.04 |
 | F | [F-002 — Character-associated Dynasty palette](https://github.com/mhaduk/ck3-dynasty-map/issues/21) | 248,849,744 | 242,958,592 | $16.39 |
 | F | [F-004 — Dynasty Map diagnostics hardening](https://github.com/mhaduk/ck3-dynasty-map/issues/29) | 140,284,028 | 137,369,728 | $15.30 |
