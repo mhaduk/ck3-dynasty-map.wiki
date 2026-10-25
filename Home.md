@@ -2,7 +2,7 @@
 
 This wiki records the project's accepted semantic assumptions and research findings. The project remains in research and preparation; these definitions do not claim a finished mod or full runtime acceptance.
 
-Developer workflow: [GUI handoff plans and CLI progress](Handoff-progress), [model routing](Model-routing) and [workflow tools](Workflow-tools), and [diagnostic escalation](Diagnostic-review), and [GUI context estimates](GUI-context). T-008, T-009 and T-010 are closed completed records: [#32](https://github.com/mhaduk/ck3-dynasty-map/issues/32), [#35](https://github.com/mhaduk/ck3-dynasty-map/issues/35), [#36](https://github.com/mhaduk/ck3-dynasty-map/issues/36). Remaining workflow candidates are deferred in [T-011](https://github.com/mhaduk/ck3-dynasty-map/blob/research/native-menu-alternative/docs/tasks/T-011-deferred-workflow-optimizations.md) / [#37](https://github.com/mhaduk/ck3-dynasty-map/issues/37); it remains open and unimplemented.
+Developer workflow: [GUI handoff plans and CLI progress](Handoff-progress), [model routing](Model-routing), [workflow tools](Workflow-tools), [diagnostic escalation](Diagnostic-review), [GUI context estimates](GUI-context), and the accepted [independent implementation review loop](Implementation-review) from [T-023 / #49](https://github.com/mhaduk/ck3-dynasty-map/issues/49); formal cost closeout is pending GUI verification.
 
 ## Assumptions and definitions
 

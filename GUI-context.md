@@ -116,3 +116,8 @@ use the actual published branch when the history has not reached the default
 branch. At closeout, no measurement means no fabricated link or history row.
 
 Accepted canonical result: [T-012](https://github.com/mhaduk/ck3-dynasty-map/blob/research/native-menu-alternative/docs/tasks/T-012-gui-context-measurement.md).
+
+
+## Review-loop handoffs
+
+For substantial implementation work using T-023, the saved GUI text estimate remains a separate diagnostic field in the same frozen handoff. It is not a billing counter and does not replace the task's saved-session cost accounting. The renderer validates the registered paired contract and leaves the `Plan of execution` as the final row. See [Independent implementation review](Implementation-review).
