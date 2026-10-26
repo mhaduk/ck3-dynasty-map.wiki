@@ -18,7 +18,7 @@
 - [AI-assisted Development](AI-assisted-Development)
 - [Model Routing](Model-routing)
 - [Handoff Progress](Handoff-progress)
-- [AI Cost](AI-Cost)
+- [Historical task accounting](AI-Cost)
 - [Diagnostic Review](Diagnostic-review)
 - [GUI Context](GUI-context)
 - [Workflow Tools](Workflow-tools)

@@ -16,6 +16,6 @@ User
 - [Independent implementation review](Implementation-review) documents the accepted review loop.
 - [Workflow tools](Workflow-tools) indexes accepted bounded tools.
 - [Diagnostic review](Diagnostic-review) is an optional accepted review method for selected uncertain technical questions; it is not a required product workflow.
-- [AI Cost](AI-Cost) contains the historical measured accounting.
+- [Historical task accounting](AI-Cost) contains the historical measured accounting.
 
 No token or cost savings claim is made.
