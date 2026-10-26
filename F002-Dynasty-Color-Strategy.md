@@ -4,15 +4,14 @@ Issue: [#21](https://github.com/mhaduk/ck3-dynasty-map/issues/21).
 
 ## Accepted behavior
 
+This is a bounded technical record, not a player color guarantee. The Wiki player overview is [Map Views](Map-Views).
+
 The user chose practical current-character-associated variation using the current player’s ordered CoA color1/color2 RGB values. A normal current-character refresh matches all six byte channels to one of 76 complete ordered roster pairs using inclusive ±5 bounds. The pair boxes are disjoint. Twelve roster pairs have no color2; missing or unmatched inputs use exact option-B green (dark 25/105/50, light 145/220/150). No Dynasty-ID lookup, nearest-color matching or persistent registry is used.
 
 The dark mix is 75% color1 + 25% color2, raised to a maximum-channel floor of 40 only when it is below that value; zero maps to 40/40/40. Light moves dark 35% toward white. Half-up byte rounding is used. Charles pair dark/light outputs are 134/59/29 and 176/128/108. The refresh selects once before existing literal writers; no automatic switch hook or timer is added. Observer mode hides custom controls without a valid player. Classification, native header, close/back control, exact F-004 tooltip text and 130x40 host geometry remain unchanged.
 
-![First Dynasty entry and Dynasty Realms tooltip](https://raw.githubusercontent.com/mhaduk/ck3-dynasty-map/research/native-menu-alternative/docs/images/f002/first-entry-dynasty-realms-tooltip.png)
 
-![Different character palette](https://raw.githubusercontent.com/mhaduk/ck3-dynasty-map/research/native-menu-alternative/docs/images/f002/multiple-character-colors.png)
 
-![Accepted map and unobscured compact menu; presentation only](https://raw.githubusercontent.com/mhaduk/ck3-dynasty-map/research/native-menu-alternative/docs/images/f002/accepted-menu-unobscured.png)
 
 
 The user reports color variation across many characters, correct observer behavior, and that the requested behavior works. These are bounded observations. The first screenshot documents the first-entry brown map and tooltip; the second shows a different palette.
