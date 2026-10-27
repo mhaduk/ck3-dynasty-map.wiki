@@ -4,7 +4,7 @@
 
 Dynasty Map adds three dynasty-focused map views to Crusader Kings III, complementing the game's native House-level map view. It groups cadet Houses through Dynasty identity.
 
-**Status:** Development build; no public beta has been released. The bounded target tested is CK3 1.20.1.2 / Steam build 26046173. This does not establish broad compatibility.
+**Status:** Development build; no public beta has been released. The bounded target tested is CK3 1.20.1.2 / Steam build 26046173. R-009 accepts a local observer-lifecycle checkpoint, while save/removal and remaining persistence gates are planned under [T-025 / #51](https://github.com/mhaduk/ck3-dynasty-map/issues/51). This does not establish beta safety or broad compatibility.
 
 ## Three views
 

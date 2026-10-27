@@ -43,7 +43,8 @@ published repository implementation does not acquire the guard until publication
 | R-006 | [#6](https://github.com/mhaduk/ck3-dynasty-map/issues/6) | CLOSED | R-006-scope-links.md |
 | R-007 | [#7](https://github.com/mhaduk/ck3-dynasty-map/issues/7) | CLOSED | Verified registry entry; issue owns specification |
 | R-008 | [#8](https://github.com/mhaduk/ck3-dynasty-map/issues/8) | CLOSED | Verified registry entry; issue owns specification |
-| R-009 | [#9](https://github.com/mhaduk/ck3-dynasty-map/issues/9) | OPEN | R-009-barony-color-safety.md |
+| R-009 | [#9](https://github.com/mhaduk/ck3-dynasty-map/issues/9) | OPEN / local checkpoint accepted; final closeout publication pending | R-009-barony-color-safety.md |
+| T-025 | [#51](https://github.com/mhaduk/ck3-dynasty-map/issues/51) | OPEN / PLANNED, not started | T-025-lifecycle-persistence-followup.md |
 | R-010 | [#10](https://github.com/mhaduk/ck3-dynasty-map/issues/10) | CLOSED | Verified registry entry; issue owns specification |
 | R-011 | [#11](https://github.com/mhaduk/ck3-dynasty-map/issues/11) | CLOSED | Verified registry entry; issue owns specification |
 | R-012 | [#12](https://github.com/mhaduk/ck3-dynasty-map/issues/12) | CLOSED | Verified registry entry; issue owns specification |

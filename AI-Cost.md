@@ -2,13 +2,13 @@
 
 | Type | Closed tasks | Total tokens | Cached tokens | API cost |
 |---|---:|---:|---:|---:|
-| R | 15 | 106,527,859 | 102,845,824 | $15.38 |
+| R | 16 | 230,875,964 | 222,994,688 | $25.56 |
 | T | 19 | 412,509,835 | 402,436,864 | $29.92 |
 | F | 3 | 545,740,537 | 531,023,616 | $64.72 |
 | B | 0 | N/A | N/A | N/A |
-| **Total** | **37** | **1,064,778,231** | **1,036,306,304** | **$110.02** |
+| **Total** | **38** | **1,189,126,336** | **1,156,455,168** | **$120.20** |
 
-Totals are approximate and based on measured usage; some historical tasks may have incomplete coverage.
+R-009 adds a partial finite-cutoff closeout estimate. The published rollup includes its user-accepted local checkpoint; GUI verified the session-backed estimate before closing Issue #9 with residual work transferred to T-025. T-025 is PLANNED and has no attributed cost here. Historical rows retain their original task prices and coverage.
 
 | Group | Task | Measured total tokens | Cached input tokens | API-equivalent USD (known models) |
 |---|---|---:|---:|---:|
@@ -17,6 +17,7 @@ Totals are approximate and based on measured usage; some historical tasks may ha
 | F | [F-004 — Dynasty Map diagnostics hardening](https://github.com/mhaduk/ck3-dynasty-map/issues/29) | 140,284,028 | 137,369,728 | $15.30 |
 | R | [R-016 — Historical My Dynasty pipeline validation on CK3 1.20.1.2](https://github.com/mhaduk/ck3-dynasty-map/issues/16) | 67,656,380 | 65,466,752 | $11.05 |
 | T | [T-023 — Independent CLI implementation review](https://github.com/mhaduk/ck3-dynasty-map/issues/49) | 182,839,219 | 179,688,832 | $10.78 |
+| R | [R-009 — Current renderer lifecycle and persistence safety](https://github.com/mhaduk/ck3-dynasty-map/issues/9) | 124,348,105 | 120,148,864 | $10.18 |
 | T | [T-001 — Incremental agent workflow optimization](https://github.com/mhaduk/ck3-dynasty-map/issues/23) | 26,435,969 | 25,512,704 | $3.64 |
 | R | [R-015 — Investigate Clerical Regions as a custom map renderer](https://github.com/mhaduk/ck3-dynasty-map/issues/15) | 12,749,637 | 12,193,152 | $2.83 |
 | T | [T-016 — Player-first public Wiki](https://github.com/mhaduk/ck3-dynasty-map/issues/42) | 30,970,092 | 29,951,744 | $2.23 |
@@ -56,6 +57,11 @@ appear last. Historical task values and their rounding are preserved. The
 R/T/F/B summary includes closed registered tasks; the Unclassified row remains
 separate historical provenance and is excluded from that summary.
 
-Known-cost totals exclude unpriced usage. Per-model counters, finite cutoffs,
-coverage and price sources remain in each task's issue/canonical record. These
-are partial API-equivalent estimates, not subscription charges or invoices.
+Known-cost totals exclude unpriced usage; N/A cost components contribute $0 to
+known-cost sums. R-009 measured 124,348,105 tokens, including an unpriced
+`codex-auto-review` bucket; its known-model estimate is $10.17636316 before
+rounding. Official price sources checked 2026-10-27: [GPT-6.1 Sol](https://developers.openai.com/api/docs/models/gpt-6.1-sol), [GPT-6 Luna](https://developers.openai.com/api/docs/models/gpt-6-luna), and [API pricing](https://developers.openai.com/api/docs/pricing). The exact per-model table, 2026-10-27T12:37:19Z cutoff, gaps, replay
+provenance and price handling are in [Issue #9](https://github.com/mhaduk/ck3-dynasty-map/issues/9)
+and the canonical R-009 record. Long-context pricing applies only to individual
+requests with more than 272K input tokens. These API-equivalent estimates are
+not subscription charges or invoices.

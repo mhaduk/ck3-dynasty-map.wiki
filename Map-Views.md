@@ -39,3 +39,14 @@ Classification uses counties. A county's role is projected to its constituent ba
 Evaluate Primary before Secondary: if both conditions match, the county receives Primary. An invalid player or Dynasty context makes the views unavailable; it is not an all-neutral result. The role names describe semantics. Actual color rendering, restoration, save/load and removal safety have separate limitations in [Compatibility & Known Issues](Compatibility-and-Known-Issues).
 
 Canonical semantics: [F-003](https://github.com/mhaduk/ck3-dynasty-map/blob/research/native-menu-alternative/docs/tasks/F-003-dynasty-subview-definitions.md), [ADR-010](https://github.com/mhaduk/ck3-dynasty-map/blob/main/docs/DECISIONS.md#adr-010--three-dynasty-views-and-their-native-map-layout), [issue #22](https://github.com/mhaduk/ck3-dynasty-map/issues/22).
+
+
+## Observer and native map behavior
+
+On the tested CK3 1.20.1.2 development path, losing the player context while a
+Dynasty view was active returned the observer to native Realms. The observer
+could select native Cultures. Returning to the original player did not force a
+Dynasty view; normal manual entry worked. This is a bounded tested behavior,
+not a guarantee for every invalid-context path. The remaining persistence and
+save/removal limits are listed in [Compatibility & Known Issues](Compatibility-and-Known-Issues)
+and tracked by [T-025 / #51](https://github.com/mhaduk/ck3-dynasty-map/issues/51).

@@ -11,3 +11,15 @@ This page indexes canonical records; it does not reproduce the full research led
 - **Architecture and decisions:** [ARCHITECTURE.md](https://github.com/mhaduk/ck3-dynasty-map/blob/main/docs/ARCHITECTURE.md), [DECISIONS.md](https://github.com/mhaduk/ck3-dynasty-map/blob/main/docs/DECISIONS.md).
 
 The repository and linked issues own detailed evidence and chronology. The Wiki reports concise outcomes and limitations.
+
+
+## R-009 local checkpoint (2026-10-27)
+
+The corrected current-DEV fallback passed the bounded observer path: automatic
+return to native Realms, native Cultures selection, return without automatic
+Dynasty reentry, then ordinary manual reentry. The final saved title identity/RGB
+map matched the corrected pre-observer checkpoint for 18,190 records. This is
+not all-world-state equality or beta safety. T-025 / #51 remains PLANNED for the
+unexplained 81-barony repeat discrepancy, corrected-candidate save/reload and
+DEV-absent checks, and complete saved-title invariants. See the [R-009 record](https://github.com/mhaduk/ck3-dynasty-map/blob/research/native-menu-alternative/docs/tasks/R-009-barony-color-safety.md)
+and [T-025 record](https://github.com/mhaduk/ck3-dynasty-map/blob/research/native-menu-alternative/docs/tasks/T-025-lifecycle-persistence-followup.md).
