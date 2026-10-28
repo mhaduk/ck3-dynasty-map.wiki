@@ -11,6 +11,10 @@ These accepted tools provide bounded evidence for developer workflows. Their rep
 AI-cost amounts are rough API-equivalent estimates for measured usage, not subscription spending. Task-specific frozen cutoffs, missing counters and partial coverage remain in the canonical task records. Current official Standard prices were checked 2026-10-23 at [OpenAI API pricing](https://developers.openai.com/api/docs/pricing?latest-pricing-expanded=true); long-context Sol requests use per-request multipliers described there and in the [model documentation](https://developers.openai.com/api/docs/models/gpt-6.1-sol).
 
 
+## T-026 workflow audit checkpoint
+
+T-026 accepted a read-only `handoff.py preview` and current result scaffold, plus a read-only implementation-review projection. It also consolidated duplicated workflow policy into canonical procedures/references and retained the existing ownership, permission, stale-state and review boundaries. Both implementation stages received R1 ACCEPTED with zero corrections. First use was within T-026 itself, so independent effectiveness and savings remain unproven. See [Issue #52](https://github.com/mhaduk/ck3-dynasty-map/issues/52), the [canonical task record](https://github.com/mhaduk/ck3-dynasty-map/blob/codex/t-026-astra-workflow-audit/docs/tasks/T-026-astra-workflow-audit.md), and the [dated deferred snapshot](https://github.com/mhaduk/ck3-dynasty-map/blob/codex/t-026-astra-workflow-audit/docs/T026_DEFERRED_OPTIMIZATIONS.md).
+
 ## Independent implementation review (T-023)
 
 Substantial implementation delegations normally use the accepted shared review loop. Before READY, GUI freezes paired execution/review contracts, profiles, acceptance evidence and a per-task correction policy: `MAX_CYCLES` with a positive selected limit, or `UNTIL_ACCEPTED_OR_ESCALATED` with no numeric limit. Three is a common proposal, not a fixed rule. Trivial work and legacy handoffs retain explicit exceptions.

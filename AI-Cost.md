@@ -3,16 +3,21 @@
 | Type | Closed tasks | Total tokens | Cached tokens | API cost |
 |---|---:|---:|---:|---:|
 | R | 16 | 230,875,964 | 222,994,688 | $25.56 |
-| T | 19 | 412,509,835 | 402,436,864 | $29.92 |
+| T | 20 | 434,486,411 | 423,432,320 | $51.99 |
 | F | 3 | 545,740,537 | 531,023,616 | $64.72 |
 | B | 0 | N/A | N/A | N/A |
-| **Total** | **38** | **1,189,126,336** | **1,156,455,168** | **$120.20** |
+| **Total** | **39** | **1,211,102,912** | **1,177,450,624** | **$142.27** |
+
+T-026 adds a partial finite-cutoff estimate (217 assigned responses; $22.07391212 known-model API-equivalent) after GUI cost verification. Its accepted workflow changes and deferred items are recorded in [Issue #52](https://github.com/mhaduk/ck3-dynasty-map/issues/52) and the [canonical task record](https://github.com/mhaduk/ck3-dynasty-map/blob/codex/t-026-astra-workflow-audit/docs/tasks/T-026-astra-workflow-audit.md). Historical rows and their original cutoff/pricing remain unchanged.
+
+T-026 uses 2026-10-27 Standard short-context prices for Astra, Sol 6.1 and Luna; no mapped request exceeded 272K input. Its per-model table and cutoff/coverage limits are in Issue #52 and the canonical task record.
 
 R-009 adds a partial finite-cutoff closeout estimate. The published rollup includes its user-accepted local checkpoint; GUI verified the session-backed estimate before closing Issue #9 with residual work transferred to T-025. T-025 is PLANNED and has no attributed cost here. Historical rows retain their original task prices and coverage.
 
 | Group | Task | Measured total tokens | Cached input tokens | API-equivalent USD (known models) |
 |---|---|---:|---:|---:|
 | F | [F-001 — Dynasty map menu and visual contract](https://github.com/mhaduk/ck3-dynasty-map/issues/20) | 156,606,765 | 150,695,296 | $33.04 |
+| T | [T-026 — Astra audit and workflow optimization](https://github.com/mhaduk/ck3-dynasty-map/issues/52) | 21,976,576 | 20,995,456 | $22.07 |
 | F | [F-002 — Character-associated Dynasty palette](https://github.com/mhaduk/ck3-dynasty-map/issues/21) | 248,849,744 | 242,958,592 | $16.39 |
 | F | [F-004 — Dynasty Map diagnostics hardening](https://github.com/mhaduk/ck3-dynasty-map/issues/29) | 140,284,028 | 137,369,728 | $15.30 |
 | R | [R-016 — Historical My Dynasty pipeline validation on CK3 1.20.1.2](https://github.com/mhaduk/ck3-dynasty-map/issues/16) | 67,656,380 | 65,466,752 | $11.05 |

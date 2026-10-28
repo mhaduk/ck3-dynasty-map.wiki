@@ -18,4 +18,6 @@ User
 - [Diagnostic review](Diagnostic-review) is an optional accepted review method for selected uncertain technical questions; it is not a required product workflow.
 - [Historical task accounting](AI-Cost) contains the historical measured accounting.
 
+T-026 / [Issue #52](https://github.com/mhaduk/ck3-dynasty-map/issues/52) records accepted local handoff-preview and policy-consolidation changes. The first use is an initial observation only; independent real-task effectiveness and savings are unproven. See the [deferred audit remainder](https://github.com/mhaduk/ck3-dynasty-map/blob/codex/t-026-astra-workflow-audit/docs/T026_DEFERRED_OPTIMIZATIONS.md).
+
 No token or cost savings claim is made.

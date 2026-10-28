@@ -6,6 +6,10 @@ Dynasty Map adds three dynasty-focused map views to Crusader Kings III, compleme
 
 **Status:** Development build; no public beta has been released. The bounded target tested is CK3 1.20.1.2 / Steam build 26046173. R-009 accepts a local observer-lifecycle checkpoint, while save/removal and remaining persistence gates are planned under [T-025 / #51](https://github.com/mhaduk/ck3-dynasty-map/issues/51). This does not establish beta safety or broad compatibility.
 
+## Workflow checkpoint
+
+T-026 completed a bounded AI-assisted workflow audit and accepted local handoff-preview and policy-deduplication changes. Partial finite-cutoff known-model estimate: $22.07391212; later effectiveness and savings remain unproven. See [Issue #52](https://github.com/mhaduk/ck3-dynasty-map/issues/52), [AI Cost](AI-Cost) and [AI-assisted Development](AI-assisted-Development).
+
 ## Three views
 
 | View | Question it answers |

@@ -45,6 +45,7 @@ published repository implementation does not acquire the guard until publication
 | R-008 | [#8](https://github.com/mhaduk/ck3-dynasty-map/issues/8) | CLOSED | Verified registry entry; issue owns specification |
 | R-009 | [#9](https://github.com/mhaduk/ck3-dynasty-map/issues/9) | OPEN / local checkpoint accepted; final closeout publication pending | R-009-barony-color-safety.md |
 | T-025 | [#51](https://github.com/mhaduk/ck3-dynasty-map/issues/51) | OPEN / PLANNED, not started | T-025-lifecycle-persistence-followup.md |
+| T-026 | [#52](https://github.com/mhaduk/ck3-dynasty-map/issues/52) | CLOSED / completed | T-026-astra-workflow-audit.md; partial cost, deferred audit remainder and effectiveness limits documented |
 | R-010 | [#10](https://github.com/mhaduk/ck3-dynasty-map/issues/10) | CLOSED | Verified registry entry; issue owns specification |
 | R-011 | [#11](https://github.com/mhaduk/ck3-dynasty-map/issues/11) | CLOSED | Verified registry entry; issue owns specification |
 | R-012 | [#12](https://github.com/mhaduk/ck3-dynasty-map/issues/12) | CLOSED | Verified registry entry; issue owns specification |
